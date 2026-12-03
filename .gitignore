@@ -6,9 +6,11 @@ target/
 !.mvn/wrapper/maven-wrapper.jar
 dependency-reduced-pom.xml
 
-# Frontend tooling
+# Frontend tooling and generated assets
 node_modules/
-npm-debug.log*
+src/main/resources/static/css/
+src/main/resources/static/js/htmx.min.js
+src/main/resources/static/js/chart.umd.js
 
 # Local data: never commit the database or its backups
 data/*
